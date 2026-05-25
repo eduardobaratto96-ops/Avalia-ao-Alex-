@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input> 
+<input id=" login " placeholder="login bem sucedido ">
+<input id="senha errada" placeholder=" conta bloqueada">
+<button onclick="processar()">Executar</button>
+
+<div id="saida"></div>
+ <script>
+let tentativas = 0;
+function processar() {
+    let senha = document.getElementById("entrada").value;
+    tentativas++;
+} if (senha) = {
+    documentgetElementById("Saida"). innerHTML = "Login bem sucedido";
+
+} else {
+    if ( tentativas > =3 ) {
+    documentgetElementById("Saida"). innerHTML = "Acesso negado";
+      } else {
+        documentgetElementById("Saida"). innerHTML "senha errada. Tentativa " + tentativas; 
+      }
+        
+    }
+     
+
+
+
+
+</script>
+
+</body>
+</html>
